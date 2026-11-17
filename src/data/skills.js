@@ -7,7 +7,7 @@ export const skillCategories = [
   },
   {
     title: 'Frontend',
-    skills: ['JavaScript', 'TypeScript', 'React', 'HTML', 'CSS', 'Tailwind CSS'],
+    skills: ['JavaScript', 'React', 'HTML', 'CSS', 'Tailwind CSS'],
   },
   {
     title: 'Backend & databases',
