@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 
 // An invalid percent-encoded fragment must not prevent the page from rendering.
 export function decodeHashId(hash) {
@@ -14,7 +14,8 @@ export function decodeHashId(hash) {
 // Scrolls to #hash targets after navigation (retrying briefly for lazily
 // rendered pages) and resets to the top on plain route changes.
 export default function useScrollToHash() {
-  const { pathname, hash, key } = useLocation();
+  const { pathname, search, hash, key } = useLocation();
+  const navigate = useNavigate();
 
   useEffect(() => {
     if (!hash) {
@@ -23,6 +24,11 @@ export default function useScrollToHash() {
     }
     const id = decodeHashId(hash);
     if (id === null) return undefined;
+    // Keep previously shared Skills links working with the canonical fragment.
+    if (id === 'stack' && pathname === '/') {
+      navigate({ pathname, search, hash: '#skill' }, { replace: true });
+      return undefined;
+    }
     let frame = 0;
     let tries = 0;
     const attempt = () => {
@@ -36,5 +42,5 @@ export default function useScrollToHash() {
     };
     attempt();
     return () => cancelAnimationFrame(frame);
-  }, [pathname, hash, key]);
+  }, [pathname, search, hash, key, navigate]);
 }

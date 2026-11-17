@@ -73,7 +73,7 @@
   .brand-name { white-space: nowrap; }
 }
 @media (max-width: 400px) {
-  /* Keep the bar on one line; the WY mark and aria-label still identify the link. */
+  /* Keep the bar on one line; the portrait and aria-label still identify the link. */
   .brand-text { display: none; }
 }
 

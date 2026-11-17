@@ -1,88 +1,20 @@
-// Verified skills only — every entry maps to coursework or project work
-// that can be explained in an interview. No percentage bars.
-
+// Selected technologies from coursework and portfolio projects.
+// Implementation details belong in the individual project case studies.
 export const skillCategories = [
   {
+    title: 'AI & data analytics',
+    skills: ['Python', 'pandas', 'NumPy', 'scikit-learn', 'PyTorch', 'KNIME', 'SAS Viya'],
+  },
+  {
     title: 'Frontend',
-    skills: [
-      'JavaScript',
-      'React',
-      'React Hooks',
-      'React Router',
-      'Vite',
-      'Material UI',
-      'HTML',
-      'CSS',
-      'Tailwind CSS',
-      'TypeScript',
-    ],
+    skills: ['JavaScript', 'TypeScript', 'React', 'HTML', 'CSS', 'Tailwind CSS'],
   },
   {
-    title: 'Backend',
-    skills: ['Python', 'FastAPI', 'Django', 'Node.js', 'Express.js', 'RESTful APIs', 'Middleware'],
+    title: 'Backend & databases',
+    skills: ['FastAPI', 'Node.js', 'Express.js', 'PostgreSQL', 'MySQL', 'SQLite'],
   },
   {
-    title: 'Database',
-    skills: ['PostgreSQL', 'MySQL', 'SQLite', 'SQLAlchemy', 'Sequelize ORM', 'CRUD', 'Relational associations'],
-  },
-  {
-    title: 'API / Integration',
-    skills: [
-      'Axios',
-      'HTTP GET / POST / PUT / DELETE',
-      'REST API integration',
-      'Axios interceptors',
-      'Stripe',
-      'Spotify Web API',
-      'OAuth 2.0',
-      'Signed webhooks',
-    ],
-  },
-  {
-    title: 'Authentication',
-    skills: [
-      'JWT',
-      'bcrypt / password hashing',
-      'Bearer tokens',
-      'Authentication middleware',
-      'Authorization / ownership checks',
-      'React Context',
-      'localStorage token handling',
-      'Secure sessions',
-      'CSRF protection',
-      'Role-based access',
-    ],
-  },
-  {
-    title: 'Forms / Validation',
-    skills: ['Formik', 'Yup', 'Input validation', 'Input sanitisation concepts'],
-  },
-  {
-    title: 'Data / Analytics',
-    skills: [
-      'Python',
-      'NumPy',
-      'pandas',
-      'KNIME',
-      'SAS Viya',
-      'Data cleaning',
-      'Data preparation',
-      'Data transformation',
-      'Data integration',
-      'Exploratory analysis',
-      'Predictive modelling',
-      'Model comparison',
-      'scikit-learn',
-      'PyTorch',
-      'MLflow',
-    ],
-  },
-  {
-    title: 'Development Tools',
-    skills: ['VS Code', 'npm', 'Postman', 'MySQL Workbench', 'Vercel', 'pytest'],
-  },
-  {
-    title: 'Version Control',
-    skills: ['Git', 'GitHub'],
+    title: 'Tools & platforms',
+    skills: ['Git', 'GitHub', 'Vite', 'Vercel', 'Postman', 'Stripe'],
   },
 ];

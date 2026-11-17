@@ -9,7 +9,7 @@ export const DEFAULT_DESCRIPTION =
 export const sectionLinks = [
   { label: 'Overview', id: 'overview' },
   { label: 'Projects', id: 'projects' },
-  { label: 'Skills', id: 'stack' },
+  { label: 'Skills', id: 'skill' },
   { label: 'Academics', id: 'academics' },
   { label: 'Contact', id: 'contact' },
 ];
