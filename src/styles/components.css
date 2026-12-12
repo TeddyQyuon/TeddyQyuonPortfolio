@@ -110,48 +110,7 @@
 .icon-button:is(:hover, :focus-visible) { border-color: var(--accent); }
 .icon { transition: transform var(--dur-fast) var(--ease-out); }
 
-/* Two-position theme switch: the thumb sits behind the active sun or moon. */
-.theme-switch {
-  position: relative;
-  display: inline-flex;
-  width: 66px;
-  height: 34px;
-  padding: 0;
-  border: 1px solid var(--border-strong);
-  border-radius: 999px;
-  background: var(--surface-2);
-  color: var(--text-faint);
-  cursor: pointer;
-  transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
-}
-.theme-switch:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--surface-3); }
-.theme-switch-thumb {
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: var(--accent);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
-  transition: transform var(--dur-base) var(--ease-out);
-}
-.theme-switch[aria-checked='true'] .theme-switch-thumb { transform: translateX(32px); }
-.theme-switch-icon {
-  position: absolute;
-  top: 50%;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 26px;
-  height: 26px;
-  transform: translateY(-50%);
-  pointer-events: none;
-}
-.theme-switch-sun { left: 3px; }
-.theme-switch-moon { right: 3px; }
-.theme-switch[aria-checked='false'] .theme-switch-sun,
-.theme-switch[aria-checked='true'] .theme-switch-moon { color: var(--on-accent); }
+.theme-switch { display: inline-flex; padding: 0; }
 
 .link-strong, .link-muted {
   display: inline-flex; align-items: center; gap: 0.35rem;

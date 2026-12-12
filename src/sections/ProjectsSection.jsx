@@ -1,3 +1,4 @@
+import { projectCount, liveDemoCount, publicRepoCount } from '../lib/projectStats';
 import { useState } from 'react';
 import { SectionHeader } from '../components/common/Dashboard';
 import ProjectPanel from '../components/projects/ProjectPanel';
@@ -23,7 +24,10 @@ export default function ProjectsSection() {
               key={f.id}
               type="button"
               aria-pressed={filter === f.id}
-              onClick={() => { setFilter(f.id); setFiltered(true); }}
+              onClick={() => {
+                setFilter(f.id);
+                setFiltered(true);
+              }}
             >
               {f.label}
               <span className="mono count">
@@ -33,17 +37,36 @@ export default function ProjectsSection() {
           ))}
         </div>
       </SectionHeader>
-      <p className="section-lede">
-        Personal projects are AI-assisted and built end to end by me. Coursework is labelled, and team
-        projects list only my own contribution. Every <strong>Live demo</strong> link opens a real,
-        deployed website you can click through in a new tab; <strong>Source code</strong> opens the
-        GitHub repository.
-      </p>
       <p className="sr-only" aria-live="polite">{`Showing ${visible.length} projects`}</p>
       <div className="project-grid" key={filter} data-motion={filtered ? 'swap' : undefined}>
         {visible.map((p, i) => (
-          <ProjectPanel key={p.slug} project={p} index={projects.indexOf(p)} motionIndex={i} />
+          <ProjectPanel key={p.slug} project={p} motionIndex={i} />
         ))}
+      </div>
+      <div className="project-notes">
+        <dl className="work-numbers">
+          <div>
+            <dt>Projects</dt>
+            <dd>{projectCount}</dd>
+            <dd>Personal + coursework</dd>
+          </div>
+          <div>
+            <dt>Live demos</dt>
+            <dd>{liveDemoCount}</dd>
+            <dd>Deployed on Vercel</dd>
+          </div>
+          <div>
+            <dt>Public repos</dt>
+            <dd>{publicRepoCount}</dd>
+            <dd>Linked from case studies</dd>
+          </div>
+        </dl>
+        <p className="section-lede">
+          Personal projects are AI-assisted and built end to end by me. Coursework is labelled, and team
+          projects list only my own contribution. Every <strong>Live demo</strong> link opens a real, deployed
+          website you can click through in a new tab; <strong>Source code</strong> opens the GitHub
+          repository.
+        </p>
       </div>
     </section>
   );

@@ -20,7 +20,7 @@ export function KpiCard({ label, value, unit, hint, tone, index, start, countDel
 export function SectionHeader({ index, eyebrow, title, id, children }) {
   return (
     <header className="section-header">
-      <p className="eyebrow">
+      <p className="eyebrow sr-only">
         <span className="mono">{index}</span> {eyebrow}
       </p>
       <div className="section-header-row">

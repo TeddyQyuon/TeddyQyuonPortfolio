@@ -18,7 +18,7 @@ export default function ContactSection() {
         <div className="panel resume-panel">
           <img src={resumePreview} alt="First page of the résumé" loading="lazy" width="180" height="254" />
           <div>
-            <h3 className="panel-title">Résumé</h3>
+            <h3 className="panel-title">Résumé (PDF)</h3>
             <p className="muted">One-page PDF with current projects, skills and the internship window.</p>
             <div className="hero-actions">
               <a className="btn btn-primary" href={personalInfo.resumePath} target="_blank" rel="noopener">
@@ -36,6 +36,7 @@ export default function ContactSection() {
         <div className="panel">
           <h3 className="panel-title">Get in touch</h3>
           <p className="muted">{personalInfo.internshipObjective}</p>
+          <p className="period"><strong>Internship window</strong> · {personalInfo.internshipDuration}<br/>{personalInfo.internshipWindow}</p>
           <ul className="channel-list">
             {channels.map((c) => (
               <li key={c.label}>
@@ -48,7 +49,7 @@ export default function ContactSection() {
                     <span className="panel-label">{c.label}</span>
                     <span className="channel-value">{c.value}</span>
                   </span>
-                  <Icon name={c.external ? 'external' : 'arrowRight'} size={16} />
+
                   {c.external && <span className="sr-only">(opens in new tab)</span>}
                 </a>
               </li>

@@ -6,6 +6,8 @@ import linkedin from '../../assets/images/social/linkedin.png';
 // Inline SVG icons (no icon library). Interface icons use a consistent stroke
 // set; social marks use the official brand glyphs so they stay recognisable.
 const strokeIcons = {
+  envelope: <><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 8 6a1.7 1.7 0 0 0 2 0l8-6"/></>,
+  globe: <><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></>,
   arrowRight: <path d="M5 12h14M13 6l6 6-6 6" />,
   arrowLeft: <path d="M19 12H5M11 6l-6 6 6 6" />,
   external: <path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" />,

@@ -15,13 +15,7 @@ export default function ThemeToggle() {
       className="theme-switch"
       onClick={toggle}
     >
-      <span className="theme-switch-icon theme-switch-sun" aria-hidden="true">
-        <Icon name="sun" size={14} />
-      </span>
-      <span className="theme-switch-icon theme-switch-moon" aria-hidden="true">
-        <Icon name="moon" size={14} />
-      </span>
-      <span className="theme-switch-thumb" aria-hidden="true" />
+      <Icon name={isDark ? 'sun' : 'moon'} size={20} />
     </button>
   );
 }

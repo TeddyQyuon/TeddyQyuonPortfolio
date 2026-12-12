@@ -21,25 +21,6 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Reserve wrapped text while the fallback and web fonts exchange. */
-.hero-intro { min-block-size: 7lh; }
-.hero-main > .muted { min-block-size: 4lh; }
-.hero-main .btn-primary { min-inline-size: calc(var(--space-8) * 2 + var(--space-4)); }
-@media (max-width: 400px) {
-  .status-pill { min-block-size: calc(2lh + var(--space-3)); }
-}
-@media (min-width: 401px) {
-  .hero-intro { min-block-size: 6lh; }
-}
-@media (min-width: 421px) {
-  .hero-intro { min-block-size: 4lh; }
-  .hero-main > .muted { min-block-size: 2lh; }
-}
-@media (min-width: 961px) {
-  .hero-intro { min-block-size: 4lh; }
-  .section-lede { min-block-size: 4lh; }
-}
-
 h1, h2, h3, h4 {
   margin: 0;
   line-height: 1.2;

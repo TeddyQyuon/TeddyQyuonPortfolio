@@ -3,14 +3,9 @@ import { Badge } from '../common/Dashboard';
 import Icon from '../common/Icon';
 import TechTagList from '../common/TechTags';
 import { loadProjectPage } from '../../lib/loadProjectPage';
-import {
-  projectBadges,
-  projectMetricsFor,
-  projectSubtitle,
-  projectTitle,
-} from '../../lib/projectStats';
+import { projectBadges, projectMetricsFor, projectSubtitle, projectTitle } from '../../lib/projectStats';
 
-export default function ProjectPanel({ project, index, motionIndex }) {
+export default function ProjectPanel({ project, motionIndex }) {
   const title = projectTitle(project);
   const cover = project.screenshots?.[0];
   const metrics = projectMetricsFor(project.slug);
@@ -18,19 +13,17 @@ export default function ProjectPanel({ project, index, motionIndex }) {
   const tech = project.cardTechnologies || project.technologies.slice(0, 6);
 
   return (
-    <article className="panel project-panel" style={{ '--i': motionIndex }} aria-labelledby={headingId} onPointerEnter={loadProjectPage} onFocus={loadProjectPage}>
-      <div className="project-panel-top">
-        <span className="mono panel-index">{String(index + 1).padStart(2, '0')}</span>
-        <div className="badges">
-          {projectBadges(project).map((b) => (
-            <Badge key={b.label} {...b} />
-          ))}
-        </div>
-      </div>
-
+    <article
+      className="project-panel"
+      data-project={project.slug}
+      style={{ '--i': motionIndex }}
+      aria-labelledby={headingId}
+      onPointerEnter={loadProjectPage}
+      onFocus={loadProjectPage}
+    >
       {cover && (
         <Link to={`/projects/${project.slug}`} className="project-thumb" tabIndex={-1} aria-hidden="true">
-          <img src={cover.src} alt="" loading="lazy" decoding="async" width="640" height="400" />
+          <img src={cover.src} alt="" loading="lazy" decoding="async" width="640" height="440" />
         </Link>
       )}
 
@@ -39,29 +32,42 @@ export default function ProjectPanel({ project, index, motionIndex }) {
           <Link to={`/projects/${project.slug}`}>{title}</Link>
         </h3>
         <p className="project-subtitle">{projectSubtitle(project)}</p>
-        <p className="project-summary">{project.cardSummary}</p>
+        <details className="work-more">
+          <summary aria-label={`Project details for ${title}`}>
+            <span>Project details</span>
+            <span aria-hidden="true" className="plus" />
+          </summary>
+          <div className="project-panel-top">
+            <div className="badges">
+              {projectBadges(project).map((b) => (
+                <Badge key={b.label} {...b} />
+              ))}
+            </div>
+          </div>
 
-        {metrics.length > 0 && (
-          <dl className="metric-row">
-            {metrics.map((m) => (
-              <div key={m.label}>
-                <dt>{m.label}</dt>
-                <dd className="mono">
-                  {m.value}
-                  {m.unit && <span className="kpi-unit">{m.unit}</span>}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        )}
+          <p className="project-summary">{project.cardSummary}</p>
 
-        <TechTagList items={tech} label={`${title} technologies`} />
+          {metrics.length > 0 && (
+            <dl className="metric-row">
+              {metrics.map((m) => (
+                <div key={m.label}>
+                  <dt>{m.label}</dt>
+                  <dd className="mono">
+                    {m.value}
+                    {m.unit && <span className="kpi-unit">{m.unit}</span>}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          )}
+
+          <TechTagList items={tech} label={`${title} technologies`} />
+        </details>
       </div>
 
       <div className="project-panel-footer">
         <Link to={`/projects/${project.slug}`} className="link-strong">
           Case study<span className="sr-only">: {title}</span>
-          <Icon name="arrowRight" size={16} />
         </Link>
         {project.demoUrl && (
           <a
@@ -71,8 +77,9 @@ export default function ProjectPanel({ project, index, motionIndex }) {
             className="link-muted"
             title="Opens the deployed live website in a new tab"
           >
-            Live demo<span className="sr-only"> of {title}: opens the deployed live website in a new tab</span>
-            <Icon name="external" size={14} />
+            Live demo
+            <span className="sr-only"> of {title}: opens the deployed live website in a new tab</span>
+            <Icon name="globe" size={15} />
           </a>
         )}
         {project.repositoryUrl && (

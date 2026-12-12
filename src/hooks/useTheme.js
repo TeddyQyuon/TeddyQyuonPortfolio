@@ -2,12 +2,12 @@ import { useCallback, useState } from 'react';
 import { flushSync } from 'react-dom';
 
 const KEY = 'tq-theme';
-const COLORS = { dark: '#0b1120', light: '#f5f7fb' };
+const COLORS = { dark: '#101216', light: '#f5f7fa' };
 
 // The initial theme is applied by public/theme-init.js before React mounts.
 export default function useTheme() {
   const [theme, setTheme] = useState(
-    () => document.documentElement.getAttribute('data-theme') || 'dark',
+    () => document.documentElement.getAttribute('data-theme') || 'light',
   );
 
   const toggle = useCallback(() => {

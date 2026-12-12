@@ -1,3 +1,4 @@
+import {personalInfo} from '../data/personalInfo';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { SectionHeader } from '../components/common/Dashboard';
@@ -19,6 +20,7 @@ export default function AcademicsSection() {
     <section className="section" aria-labelledby="academics-title" id="academics">
       <SectionHeader index="04" eyebrow="Academics" title="Education & results" id="academics-title" />
 
+      <p className="study-info">{personalInfo.currentStudy}</p>
       <div className="academics-grid">
         <div className="panel gpa-panel">
           <p className="panel-label">Current GPA · Nanyang Polytechnic</p>
