@@ -3,14 +3,14 @@
 // projects.js. Do not add a number here that is not stated there.
 export const projectMetrics = {
   'gamevault-marketplace': [
-    { label: 'Release tests', value: '110' },
+    { label: 'Release tests', value: '105' },
     { label: 'Catalogue products', value: '37' },
     { label: 'Subscriptions', value: '15' },
   ],
   'sole-district': [
-    { label: 'Earlier backend checks', value: '42' },
+    { label: 'Backend tests', value: '53' },
     { label: 'Database', value: 'PG 16' },
-    { label: 'Catalogue pieces', value: '175' },
+    { label: 'Catalogue pieces', value: '176' },
   ],
   'scenthaus-intelligence': [
     { label: 'Earlier backend tests', value: '119' },

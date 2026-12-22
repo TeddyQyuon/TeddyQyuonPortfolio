@@ -4,12 +4,12 @@ I’m an Applied AI & Analytics student at Nanyang Polytechnic. This portfolio p
 
 **[teddy-qyuon-portfolio.vercel.app](https://teddy-qyuon-portfolio.vercel.app)**
 
-![Portfolio homepage in dark mode, showing the introduction, navigation and project dashboard](.github/preview.png)
+![Portfolio homepage in dark mode, showing the introduction, portrait and featured projects](.github/preview.png)
 
 ## Highlights
 
 - Project case studies with screenshots and filters for personal projects and coursework.
-- Skills charts, semester results and a GPA trend chart.
+- Skills, semester results and a GPA trend chart.
 - Persistent light and dark themes across desktop and mobile layouts.
 - Keyboard navigation, screen-reader labels and reduced-motion support.
 - A strict Content Security Policy, applied to production and local preview.
