@@ -11,4 +11,11 @@ The original captures remain available for the other case-study flows. No screen
 
 # December 2026 live UI captures
 
-GameVault (home, product, subscriptions), SOLE DISTRICT (home, product, checkout), MeterWise and Playlist Port images in `current/` were captured from the public deployments on 22 December 2026. No payment, order or playlist transfer was made.
+The images in `current/` were captured from the public deployments on 22 December 2026, after the December design updates, at 1348 x 926 and double pixel density, then saved at 2022 x 1389:
+
+- GameVault: home, product, subscriptions.
+- SOLE DISTRICT: home, product, checkout with payment disabled.
+- MeterWise: estate overview, and a simulated work order in a private demo workspace.
+- Playlist Port: home and the sample transfer.
+
+No payment, order or playlist transfer was made. The SCENTHAUS images are earlier captures.

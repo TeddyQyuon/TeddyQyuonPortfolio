@@ -34,7 +34,7 @@ function Availability() {
         onClick={() => setOpen(!open)}
       >
         <span className="available" aria-hidden="true" />
-        <span>Open to a 1-year internship · {start.replace(/^\d+ /, '')} start</span>
+        <span>Open to a {personalInfo.internshipDuration.replace(' weeks', '-week')} internship · {start.replace(/^\d+ /, '')} start</span>
         <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
           <path d="m3.5 6 4.5 4.5L12.5 6" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
         </svg>
