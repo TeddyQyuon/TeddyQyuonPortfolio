@@ -3,6 +3,7 @@ import soleCurrent from '../assets/images/projects/current/sole-district.webp';
 import scentCurrent from '../assets/images/projects/current/scenthaus.webp';
 import meterCurrent from '../assets/images/projects/current/meterwise.webp';
 import playlistCurrent from '../assets/images/projects/current/playlist-port.webp';
+import playlistDemo from '../assets/images/projects/current/playlist-port-demo.webp';
 // Project data — verified claims only.
 // Rules enforced here:
 // - Team projects clearly identified; "myContribution" contains ONLY my work.
@@ -17,7 +18,7 @@ import trainValidation from '../assets/images/projects/gym-calories-predictive-a
 import caloriesByWorkout from '../assets/images/projects/gym-calories-predictive-analysis/calories-by-workout-type.png';
 import modelComparisonChart from '../assets/images/projects/gym-calories-predictive-analysis/model-comparison.png';
 import leaveSignIn from '../assets/images/projects/annual-leave/sign-in-rbac.png';
-import meterwiseWorkOrders from '../assets/images/projects/meterwise/work-order-audit.jpg';
+import meterwiseWorkOrders from '../assets/images/projects/current/meterwise-work-orders.webp';
 import scenthausOverview from '../assets/images/projects/scenthaus/admin-overview.png';
 import scenthausStorefront from '../assets/images/projects/scenthaus/storefront-verified.jpg';
 import scenthausQuickAdd from '../assets/images/projects/scenthaus/quick-add-verified.jpg';
@@ -163,7 +164,7 @@ const projectData = [
     learnings: "How PostgreSQL row locks, idempotent payment events, single-use account links, queued notifications, staff permissions and reviewed merchant records fit into a retail application, while separating implementation and test evidence from commercial readiness.",
     screenshots: [{
       src: soleCurrent,
-      alt: "SOLE DISTRICT updated streetwear storefront with brand navigation, 176 catalogue pieces and editorial hero.",
+      alt: "SOLE DISTRICT streetwear storefront with a portfolio demo notice, category navigation and an editorial hero titled The Daily Rotation.",
       caption: "Live storefront captured on 22 December 2026. Products, prices and stock are illustrative.",
     }, {
       src: soleDistrictProduct,
@@ -437,10 +438,10 @@ const projectData = [
     cardSummary: "Copy Spotify playlists and album links into private playlists with preserved track order. A searchable, paginated transfer queue keeps progress and Cancel within reach; empty playlists are skipped so the queue keeps moving.",
     cardContribution: 'Project scope, transfer flow and full-stack development with AI assistance.',
     cardTechnologies: ['React', 'Vite', 'Node.js', 'Express.js', 'Spotify Web API'],
-    cardNote: 'Free & Premium accounts · Spotify developer allowlist required.',
+    cardNote: 'Sample demo needs no sign-in · Real transfers need an approved Spotify account.',
     slug: 'playlist-port-spotify-mover',
     results: "The 4 November release passed 55 automated tests and a production build. Regression coverage includes empty-playlist completion, large queue navigation and album-link validation. The deployed homepage exposes playlist and album inputs; authenticated transfers require approved Spotify accounts. The 5 November security maintenance updates vulnerable frontend and Express transitive dependencies. The production build, all 55 automated tests and dependency audit passed. The production deployment is ready and its public health endpoint responds successfully. Authenticated transfers still require approved Spotify accounts.",
-    demoAccessNote: "Spotify-to-Spotify transfers support Free and Premium accounts on the Development Mode allowlist. Albums become new private playlists. Local and unavailable items are skipped; other music services are planned.",
+    demoAccessNote: "Choose Try it with sample playlists to walk through a transfer without a Spotify account; nothing is sent to Spotify. Real Spotify-to-Spotify transfers support Free and Premium accounts on the Development Mode allowlist. Albums become new private playlists. Local and unavailable items are skipped; other music services are planned.",
     name: 'Playlist Port — Spotify Playlist Mover',
     category: 'Full-Stack',
     type: 'Personal MVP',
@@ -472,8 +473,12 @@ const projectData = [
     learnings: "How OAuth, paginated third-party APIs, cancellation and explicit transfer states support a reliable music-library workflow.",
     screenshots: [{
       src: playlistCurrent,
-      alt: "Playlist Port homepage with four transfer steps and options to connect Spotify or paste a link.",
-      caption: "Live homepage captured on 22 December 2026. Demo access requires an approved Spotify account; other music services remain on the roadmap.",
+      alt: "Playlist Port homepage with four transfer steps and options to connect Spotify, paste a link or try sample playlists.",
+      caption: "Live homepage captured on 22 December 2026. Connecting Spotify needs an approved account; the sample transfer needs no sign-in.",
+    }, {
+      src: playlistDemo,
+      alt: 'Playlist Port sample transfer with two of six playlists selected and a notice that nothing is sent to Spotify.',
+      caption: 'Sample transfer captured on 22 December 2026. The playlists are made up and nothing is sent to Spotify.',
     }],
     repositoryUrl: 'https://github.com/TeddyQyuon/playlist-port',
     demoUrl: 'https://playlist-port-nine.vercel.app/',
@@ -540,13 +545,13 @@ const projectData = [
     screenshots: [
       {
         src: meterCurrent,
-        alt: "MeterWise refreshed estate overview with reporting filters, energy metrics, data-quality warning and sidebar navigation.",
+        alt: "MeterWise estate overview with town, block and period filters, energy metrics, an hourly energy chart and a missing-readings warning.",
         caption: "Live dashboard captured on 22 December 2026. Public building metadata is real; meter readings and maintenance are simulated. Missing intervals withhold derived totals.",
       },
       {
         src: meterwiseWorkOrders,
         alt: 'MeterWise maintenance queue showing a simulated pump inspection with verified status, an assigned review team and four workflow stages.',
-        caption: 'A simulated inspection records evidence through assignment, completion and a separate verification step. No real contractor is dispatched.',
+        caption: 'Work orders captured on 22 December 2026. A simulated inspection records evidence through assignment, completion and a separate verification step. No real contractor is dispatched.',
       },
     ],
     repositoryUrl: 'https://github.com/TeddyQyuon/meterwise',
