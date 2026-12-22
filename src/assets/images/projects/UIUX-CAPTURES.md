@@ -8,3 +8,7 @@ These images were captured from the verified public deployments on 8 October 202
 - `playlist-port-live-home.jpg`: Playlist Port home with the new start action and authentic Spotify, Apple Music and YouTube Music marks. Other providers remain unavailable.
 
 The original captures remain available for the other case-study flows. No screenshot represents a new real payment, dispatch or authenticated playlist transfer during this refresh.
+
+# December 2026 live UI captures
+
+GameVault (home, product, subscriptions), SOLE DISTRICT (home, product, checkout), MeterWise and Playlist Port images in `current/` were captured from the public deployments on 22 December 2026. No payment, order or playlist transfer was made.
