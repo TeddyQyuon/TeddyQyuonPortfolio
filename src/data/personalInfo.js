@@ -9,9 +9,9 @@ export const personalInfo = {
     'I’m Teddy, a Year 2 Applied AI & Analytics student at Nanyang Polytechnic. I build React applications, Python and Node.js APIs, and data workflows — from playlist transfers to commerce and estate energy analytics.',
   internshipWindow: '29 March 2027 – 28 January 2028',
   internshipDuration: '44 weeks',
-  // 1-year internship objective.
+  // 44-week internship objective.
   internshipObjective:
-    'Seeking a 1-year technology internship (2027) in Software Engineering, Full-Stack Development, Data / Analytics, or related technical roles.',
+    'Seeking a 44-week technology internship (2027) in Software Engineering, Full-Stack Development, Data / Analytics, or related technical roles.',
   currentStudy:
     'Year 2, Diploma in Applied AI & Analytics, Nanyang Polytechnic — Expected graduation May 2028',
   location: 'Singapore',

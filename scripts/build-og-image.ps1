@@ -35,7 +35,7 @@ $g.DrawString('~/portfolio', $label, (New-Object System.Drawing.SolidBrush $mute
 # Status pill.
 $g.FillEllipse((New-Object System.Drawing.SolidBrush $green), 92, 214, 14, 14)
 $pill = New-Object System.Drawing.Font 'Segoe UI', 24, ([System.Drawing.FontStyle]::Bold), ([System.Drawing.GraphicsUnit]::Pixel)
-$g.DrawString('Open to a 1-year internship  -  March 2027', $pill, (New-Object System.Drawing.SolidBrush $green), 116, 204)
+$g.DrawString('Open to a 44-week internship  -  March 2027', $pill, (New-Object System.Drawing.SolidBrush $green), 116, 204)
 
 # Name and role.
 $name = New-Object System.Drawing.Font 'Segoe UI', 86, ([System.Drawing.FontStyle]::Bold), ([System.Drawing.GraphicsUnit]::Pixel)
